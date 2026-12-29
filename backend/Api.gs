@@ -54,7 +54,7 @@ function apiRoute_(req) {
 /* ---------- the OLD app ---------- */
 // The old app's link now shows a "moved" page, and its sign-in uses the same 6-digit PIN and lockout.
 // (These replace the old versions in Budget App Editor.gs because this file loads after it.)
-var API_NEW_APP_URL = 'https://nicktrudy.github.io/trudden-budget/';
+var API_NEW_APP_URL = 'https://nicktrudy.github.io/Trudden-Budget/';
 function doGet() {
   return HtmlService.createHtmlOutput(
     '<meta name="viewport" content="width=device-width,initial-scale=1">' +
